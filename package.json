@@ -14,6 +14,8 @@
     "filelist": "node scripts/generate-filelist.js",
     "build:apk": "eas build -p android --profile preview",
     "build:onestore": "eas build -p android --profile onestore",
+    "build:playstore": "eas build -p android --profile playstore",
+    "build:appstore": "eas build -p ios --profile production",
     "lint": "eslint .",
     "prepare": "husky",
     "licenses:gen": "node scripts/gen-licenses.mjs"
