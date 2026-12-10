@@ -12,8 +12,17 @@
       "distribution": "internal"
     },
     "onestore": {
+      "extends": "production",
+      "distribution": "store",
       "android": {
         "buildType": "apk"
+      }
+    },
+    "playstore": {
+      "extends": "production",
+      "distribution": "store",
+      "android": {
+        "buildType": "app-bundle"
       }
     },
     "production": {
