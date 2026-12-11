@@ -4,7 +4,7 @@ module.exports = {
   expo: {
     name: 'Pic N Go',
     slug: 'png',
-    version: '1.1.0',
+    version: '1.2.0',
     orientation: 'portrait',
     icon: './assets/images/logo/icon.png',
     userInterfaceStyle: 'light',
